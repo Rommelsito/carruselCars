@@ -1,0 +1,106 @@
+:root {
+  --text: #ffffff;
+  --text-h: #08060d;
+  --bg: #1b1b1e;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.titulo-header {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 4em;
+  h1 {
+    padding: 0.4em;
+    border-radius: 0.7em;
+    font-size: 1.8rem;
+    color: #ffffff;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 3px solid #aa3bff;
+    cursor: default;
+    transition: all 0.3s ease;
+
+    &:hover {
+      transform: translateY(-12px);
+    }
+  }
+}
+
+.carrusel-container {
+  display: flex;
+  gap: 0.2em;
+
+  article {
+    height: 22em;
+    display: flex;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.4s ease;
+
+    img {
+      border-radius: 0.4em;
+    }
+
+    &:hover {
+      transform: translateY(-20px);
+    }
+
+    h3 {
+      display: flex;
+      position: absolute;
+      bottom: 1em;
+      left: 50%;
+      transform: translateX(-50%);
+      cursor: pointer;
+      white-space: nowrap;
+      font-size: 1em;
+      font-weight: 600;
+      text-shadow: 2px 4px 4px rgba(0, 0, 0, 0.8);
+
+      border-radius: 3em;
+      padding: 0 0.6em;
+      border-bottom: 3px solid #ffffff;
+    }
+  }
+}
